@@ -33,7 +33,7 @@ Work experience
   * Built a CNN image classifier to recognise digital images in an online racing game, capturing information (speed, time, round) to help measure AI agent performance during online testing.
   * Used Dataset Aggregation (DAgger) to improve the digital recognizer, achieving over 90% accuracy.
 
-* **Research Assistant**, National Tsing Hua University — Soft-Matter Physics Lab (Sep 2015 - Jun 2017)
+* **Research Assistant**, National Tsing Hua University — Soft-Matter Physics Lab (Sep 2016 - Jun 2017)
   * Conducted research on Zipf's law and scaling properties in natural languages.
 
 * **Research Assistant**, National Tsing Hua University — Precision Measurement Lab (Oct 2013 - Jun 2015)
