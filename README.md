@@ -10,8 +10,9 @@ A CV and homepage built with Jekyll, served via GitHub Pages.
 * `_data/navigation.yml` — top nav linking Home and CV.
 * `images/profile.jpg` — profile photo shown in the sidebar.
 * `_layouts/`, `_includes/`, `_sass/`, `assets/` — vendored theme (unmodified).
-* `scripts/build_cv.py` — generates `CV.pdf` (ReportLab). Run `python3 scripts/build_cv.py`
-  after editing its content to regenerate the PDF; keep it in sync with `_pages/cv.md`.
+* `scripts/build_cv.py` — generates `CV.pdf` (ReportLab). Install dependencies with
+  `pip install -r scripts/requirements.txt`, then run `python3 scripts/build_cv.py` after
+  editing its content to regenerate the PDF; keep it in sync with `_pages/cv.md`.
 
 ## Attribution
 
