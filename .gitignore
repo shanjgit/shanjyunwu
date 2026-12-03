@@ -25,3 +25,11 @@ package-lock.json
 *.pdf
 
 CLAUDE.md
+
+.end/
+
+*.tex
+*.aux
+*.log
+*.out
+.venv/
